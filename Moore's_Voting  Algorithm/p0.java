@@ -1,7 +1,7 @@
 import java.util.*;
 class Demo{
 	public static void main(String[]args){
-		int arr[]={2,8,2,8,2,9,2};
+		int arr[]={2,8,2,9,2,9,2};
 		for(int i=0; i<arr.length; i++){
 			for(int j=0; j<arr.length-i-1; j++){
 				if(arr[j]>arr[j+1]){
@@ -17,10 +17,11 @@ class Demo{
 			if(arr[i]==arr[i-1]){
 				end=i;
 			}else{
-				if(((end-start)+1)>(arr.length/2)){
-					System.out.println("Majority Element : "+arr[i-1]);
-				}
 				start=i;
+			}
+			if(((end-start)+1)>(arr.length/2)){
+				System.out.println("Majority Element : "+arr[i-1]);
+				break;
 			}
 		}
 	}
