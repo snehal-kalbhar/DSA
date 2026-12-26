@@ -10,6 +10,6 @@ class Demo{
 				sum+=matrix[i][j];
 			}
 		}
-		System.out.println("Sum : "+sum);
+		System.out.println("Sum:"+sum);
 	}
 }
